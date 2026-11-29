@@ -118,13 +118,26 @@ if st.session_state.respuesta is not None:
 #Implementación despues de sugerencias 
 st.divider()
 st.subheader("🤖 Reto rápido de 3 cultivos")
-st.write("Elige entre 3 productos cuál crees que tiene mayor producción total acumulada.")
+st.write("Elige entre 3 productos cuál crees que tiene mayor producción total acumulada (3 rondas por partida).")
+
+RONDAS_RETO = 3
 
 if "reto_opciones" not in st.session_state:
     st.session_state.reto_opciones = random.sample(produccion.index.tolist(), 3)
 
 if "reto_resultado" not in st.session_state:
     st.session_state.reto_resultado = None
+
+if "reto_ronda" not in st.session_state:
+    st.session_state.reto_ronda = 1
+
+if "reto_puntaje" not in st.session_state:
+    st.session_state.reto_puntaje = 0
+
+if "reto_guardado" not in st.session_state:
+    st.session_state.reto_guardado = False
+
+st.caption(f"Ronda {st.session_state.reto_ronda} de {RONDAS_RETO} | Aciertos del reto: {st.session_state.reto_puntaje}")
 
 reto_cols = st.columns(3)
 for i, prod in enumerate(st.session_state.reto_opciones):
@@ -137,6 +150,7 @@ for i, prod in enumerate(st.session_state.reto_opciones):
         ):
             mejor_prod = max(st.session_state.reto_opciones, key=lambda x: produccion[x])
             if prod == mejor_prod:
+                st.session_state.reto_puntaje += 1
                 st.session_state.reto_resultado = f"¡Bien! {prod} es el de mayor producción entre los 3."
             else:
                 st.session_state.reto_resultado = f"Casi: el mayor de los 3 era {mejor_prod}."
@@ -147,7 +161,23 @@ if st.session_state.reto_resultado is not None:
     for prod in st.session_state.reto_opciones:
         st.write(f"- {prod}: {produccion[prod]:,.2f}")
 
-    if st.button("Nueva ronda de 3", key="nueva_ronda_reto"):
-        st.session_state.reto_opciones = random.sample(produccion.index.tolist(), 3)
-        st.session_state.reto_resultado = None
-        st.rerun()
+    if st.session_state.reto_ronda < RONDAS_RETO:
+        if st.button("Siguiente ronda del reto", key="siguiente_ronda_reto"):
+            st.session_state.reto_ronda += 1
+            st.session_state.reto_opciones = random.sample(produccion.index.tolist(), 3)
+            st.session_state.reto_resultado = None
+            st.rerun()
+    else:
+        if not st.session_state.reto_guardado:
+            st.session_state.partidas.append(st.session_state.reto_puntaje)
+            st.session_state.reto_guardado = True
+
+        st.success(f"¡Reto terminado! Puntaje registrado: {st.session_state.reto_puntaje}/{RONDAS_RETO}")
+
+        if st.button("Jugar reto de nuevo", key="reiniciar_reto"):
+            st.session_state.reto_ronda = 1
+            st.session_state.reto_puntaje = 0
+            st.session_state.reto_guardado = False
+            st.session_state.reto_opciones = random.sample(produccion.index.tolist(), 3)
+            st.session_state.reto_resultado = None
+            st.rerun()
