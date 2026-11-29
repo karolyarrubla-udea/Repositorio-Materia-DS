@@ -25,16 +25,19 @@ Aplicación web desarrollada para el curso de Algoritmia y Programación de la U
 
 ### Jose Luis Correa Salazar
 
-<img src="assets/jose.jpg" width="150" alt="Foto de Jose">
+<img src="assets/jose.jpg" width="160" alt="Foto de Jose">
 
 **Programa:** Ingeniería Industrial
 
-**Habilidades:**
-- **Automatización de procesos con Python:** experiencia en automatización de procesos usando Python.
+**Vínculo académico:** Estudiante de Ingeniería Industrial.
+
+**Habilidades:** Habilidades en Automatización de Procesos con Python, Análisis de datos con SQL y proyectos de Inteligencia de Negocio, con fortalezas trabajando en equipos multidisciplinarios en la industria de las telecomunicaciones y el sector microfinanciero.
+
+- **Automatización de procesos con Python:** habilidades en automatización de procesos usando Python.
 - **Análisis de datos con SQL:** experiencia en análisis de datos con SQL.
-- **Inteligencia de negocio:** participación en proyectos de inteligencia de negocio.
-- **Trabajo en equipo multidisciplinario:** fortalezas trabajando en equipos en industrias como telecomunicaciones y microfinanzas.
-- **Intereses actuales:** GIS y Open Finance aplicados a la inclusión financiera en Colombia.
+- **Inteligencia de negocio:** participación en proyectos de Inteligencia de Negocio.
+- **Trabajo multidisciplinario:** fortalezas en equipos multidisciplinarios en telecomunicaciones y sector microfinanciero.
+- **Intereses actuales:** interesado en GIS y Open Finance aplicado a la inclusión financiera en Colombia.
 
 ## Nombre del proyecto y detalles
 
