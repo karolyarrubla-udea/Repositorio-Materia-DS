@@ -7,11 +7,6 @@ Aplicación web desarrollada para el curso de Algoritmia y Programación de la U
 
 ## Integrantes
 
-### Dahiana García Herrera
-**Programa:** Ingeniería Industrial
-
-**Habilidades:**
-
 ### Karoly Arrubla Rojas
 
 <img src="assets/karoly.jpeg" width="150" alt="Foto de Karoly">
@@ -26,7 +21,6 @@ Aplicación web desarrollada para el curso de Algoritmia y Programación de la U
 - **Análisis de datos con Python:** ha tomado cursos de análisis de datos y programación en Python, y maneja los conceptos básicos.
 - **Tecnología e interfaces:** facilidad para entender cualquier interfaz y la administración de distintos sistemas operativos.
 - **Tecnologías emergentes:** buen manejo de computadores y de herramientas tecnológicas nuevas.
-- **Aprendizaje rápido:** se adapta pronto a herramientas y sistemas nuevos.
 - **Visión agropecuaria:** conocimiento del sector agrícola, útil para interpretar los datos de este proyecto.
 
 ### Jose Luis Correa Salazar
@@ -35,8 +29,12 @@ Aplicación web desarrollada para el curso de Algoritmia y Programación de la U
 
 **Programa:** Ingeniería Industrial
 
-**Habilidades:** Estudiante con habilidades en Automatiazación de Procesos con Python, Análisis de datos con SQL y proyectos de Inteligencia de Negocio, fortalezas trabajando en equipos multidisciplinares en la industria de las telecomunicaciones y el sector micro financiero. Actualmente interesado en GIS y Open Finance aplicado a la inclusión financiera en Colombia.
-
+**Habilidades:**
+- **Automatización de procesos con Python:** experiencia en automatización de procesos usando Python.
+- **Análisis de datos con SQL:** experiencia en análisis de datos con SQL.
+- **Inteligencia de negocio:** participación en proyectos de inteligencia de negocio.
+- **Trabajo en equipo multidisciplinario:** fortalezas trabajando en equipos en industrias como telecomunicaciones y microfinanzas.
+- **Intereses actuales:** GIS y Open Finance aplicados a la inclusión financiera en Colombia.
 
 ## Nombre del proyecto y detalles
 
@@ -56,3 +54,6 @@ Aplicación web orientada a la exploración y visualización de datos de product
 ## Objetivo
 
 Facilitar la consulta y comparación de indicadores de productividad agrícola a partir de datos públicos.
+
+### Juego interactivo en vivo
+- **Jugar:** [V.P. Agrícola — Jugar](https://repositorio-materia-ds-zav8iywbe9xrytfredxfc2.streamlit.app/Jugar)
