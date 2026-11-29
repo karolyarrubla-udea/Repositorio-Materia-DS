@@ -68,9 +68,7 @@ with col_k:
     st.markdown("**Karoly Arrubla Rojas**")
     st.write("**Programa:** Ingeniería Industrial")
     st.write(
-        "**Vínculo académico:** Estudiante de Ingeniería Industrial, Facultad de "
-        "Ingeniería, Universidad de Antioquia. Tecnóloga en Gestión de Empresas "
-        "Agropecuarias."
+        "**Vínculo académico:** Estudiante de Ingeniería Industrial."
     )
     st.write(
         "**Habilidades:** Tecnóloga en gestión de empresas agropecuarias que hoy "
