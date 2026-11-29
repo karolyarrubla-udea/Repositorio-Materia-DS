@@ -117,7 +117,7 @@ if st.session_state.respuesta is not None:
 
 #Implementación despues de sugerencias 
 st.divider()
-st.subheader("🤖 Implementación sugerida por Copilot: Reto rápido de 3 cultivos")
+st.subheader("🤖 Reto rápido de 3 cultivos")
 st.write("Elige entre 3 productos cuál crees que tiene mayor producción total acumulada.")
 
 if "reto_opciones" not in st.session_state:
