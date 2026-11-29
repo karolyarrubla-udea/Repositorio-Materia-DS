@@ -14,7 +14,7 @@ Aplicación web desarrollada para el curso de Algoritmia y Programación de la U
 
 **Programa:** Ingeniería Industrial
 
-**Vínculo académico:** Estudiante de Ingeniería Industrial, Facultad de Ingeniería, Universidad de Antioquia. Tecnóloga en Gestión de Empresas Agropecuarias (SENA, 2022).
+**Vínculo académico:** Estudiante de Ingeniería Industrial.
 
 **Habilidades:** Tecnóloga en gestión de empresas agropecuarias que hoy cursa Ingeniería Industrial. Conoce cómo funciona una empresa del sector agropecuario y combina esa mirada con el análisis de datos.
 
